@@ -8,7 +8,7 @@ order: 8
 
 | Institution and Role | Period |
 | --- | --- |
-| Remote Intern, Johns Hopkins University, advisor: Prof. Yinzhi Cao | Jun 2026 – Present |
+| Remote Intern, Johns Hopkins University, advisor: [Prof. Yinzhi Cao](https://www.yinzhicao.org) | Jun 2026 – Present |
 | Remote Intern, University of Central Florida, advisor: Prof. Xueqiang Wang | Feb 2026 – Jun 2026 |
 |Software Engineer, Alibaba | Jul 2023 – Aug 2025 |
 |Intern Engineer, ByteDance | Jun 2022 – Sep 2022 |
