@@ -69,7 +69,7 @@ const assertions = [
   ['talk Markdown folder', existsSync('_talks/.gitkeep')],
   ['empty-section suppression', layout.includes("visible_content != ''")],
   ['uploaded profile image', sectionSources.includes('images/personal.png') && existsSync('images/personal.png')],
-  ['JHU remote research internship biography', sectionSources.includes('Luckily, I am currently a remote research intern at Johns Hopkins University, advised by [Prof. Yinzhi Cao](https://www.yinzhicao.org).')],
+  ['JHU remote internship biography', sectionSources.includes('Luckily, I am currently a remote intern at Johns Hopkins University, advised by [Prof. Yinzhi Cao](https://www.yinzhicao.org).')],
   ['master degree grammar', sectionSources.includes("I received my master's degree")],
   ['CV removed from About', !sectionSources.includes('assets/cv.pdf')],
   ['CV PDF removed', !existsSync('assets/cv.pdf')],
