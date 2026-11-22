@@ -51,6 +51,7 @@ const assertions = [
   ['Awards Markdown section', awardsSection.includes('## Selected Honors & Awards')],
   ['nine award entries', (awardsSection.match(/^\| .+ \| 20\d{2} \|$/gmu) || []).length === 9],
   ['Experience Markdown section', experiencesSection.includes('## Experience') && experiencesSection.includes('Johns Hopkins University') && experiencesSection.includes('University of Central Florida')],
+  ['Xueqiang Wang homepage link', experiencesSection.includes('[Prof. Xueqiang Wang](https://xw48.github.io/)')],
   ['four experience entries', (experiencesSection.match(/^\|\s*.+\|\s*(?:Jun|Feb|Jul) 20\d{2} .+\|$/gmu) || []).length === 4],
   ['StarBugs Markdown section', starbugsSection.includes('section_id: starbugs') && starbugsSection.includes('nav: StarBugs')],
   ['StarBugs Markdown content', starbugsBody.includes('## StarBugs') && starbugsBody.includes('| Advisory | Project / Product | Impact |') && !starbugsBody.includes('CVE-YYYY-NNNN')],
