@@ -15,7 +15,6 @@ order: 4
   <p class="paper-links">
     {% assign has_previous_link = false %}
     {% if post.paper %}<a href="{{ post.paper }}">paper</a>{% assign has_previous_link = true %}{% elsif post.pdf %}<a href="{{ post.pdf | relative_url }}">paper</a>{% assign has_previous_link = true %}{% endif %}
-    {% if post.acm %}{% if has_previous_link %} / {% endif %}<a href="{{ post.acm }}">ACM DL</a>{% assign has_previous_link = true %}{% endif %}
     {% if post.artifact %}{% if has_previous_link %} / {% endif %}<a href="{{ post.artifact }}">artifact</a>{% assign has_previous_link = true %}{% endif %}
     {% if post.poster %}{% if has_previous_link %} / {% endif %}<a href="{{ post.poster | relative_url }}">poster</a>{% assign has_previous_link = true %}{% endif %}
     {% if post.code %}{% if has_previous_link %} / {% endif %}<a href="{{ post.code }}">code</a>{% assign has_previous_link = true %}{% endif %}

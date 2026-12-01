@@ -44,7 +44,7 @@ const assertions = [
   ['artifact publication link', publicationSection.includes('post.artifact')],
   ['CCS 2026 publication Markdown', existsSync('_posts/2026-08-01-when-ad-networks-misbehave.md')],
   ['CCS 2026 arXiv link removed', !ccsPublication.includes('arxiv.org')],
-  ['CCS 2026 ACM DL link', ccsPublication.includes('acm: "https://dl.acm.org/doi/10.1145/3830454.3846636"') && publicationSection.includes('post.acm')],
+  ['CCS 2026 ACM paper link', ccsPublication.includes('paper: "https://dl.acm.org/doi/10.1145/3830454.3846636"')],
   ['publication feature list', ccsPublication.includes('features:\n  - ') && publicationSection.includes('for feature in post.features')],
   ['poster loop in Markdown', posterSection.includes('for post in poster_posts')],
   ['poster category', posterSection.includes("post.categories contains 'poster'")],
